@@ -2,6 +2,7 @@
 .env
 service-account.json
 **/service-account.json
-
+.schema.sql
+.seed.sql
 __pycache__/
 venv/
